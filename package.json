@@ -1,0 +1,19 @@
+{
+  "name": "bls-ocr-server",
+  "version": "1.0.0",
+  "description": "Free OCR server for BLS captchas with advanced image processing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0",
+    "sharp": "^0.33.0",
+    "tesseract.js": "^5.0.3",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
